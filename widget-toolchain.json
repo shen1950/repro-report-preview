@@ -1,0 +1,11 @@
+{
+  "formatVersion": 2,
+  "profileId": "widget-sdk-0.11.1",
+  "sdk": "0.11.1",
+  "protocol": {
+    "schemaVersion": 1,
+    "hostApiVersion": 1,
+    "digest": "sha256:59628706b6ff84f908207add2c1c7d834268b4e09bbef0803d0950dffa40e9df"
+  },
+  "createdWithCli": "0.7.2"
+}

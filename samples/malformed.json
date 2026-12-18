@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "requestId": "repro-report-preview-malformed",
+  "instanceId": "repro-report-preview",
+  "revision": 1,
+  "contribution": "file-preview",
+  "state": "complete",
+  "content": {
+    "contribution": "file-preview",
+    "file": {
+      "id": "sample-malformed",
+      "kind": "file",
+      "name": "broken_report.json",
+      "extension": "json"
+    },
+    "preview": {
+      "format": "text"
+    }
+  },
+  "context": {
+    "locale": "zh-CN",
+    "theme": {
+      "mode": "light",
+      "tokens": {
+        "background": "#ffffff",
+        "foreground": "#1f2328",
+        "muted": "#f3f4f6",
+        "mutedForeground": "#6b7280",
+        "border": "#d0d7de",
+        "primary": "#0969da",
+        "danger": "#cf222e"
+      }
+    },
+    "viewport": {
+      "width": 640,
+      "height": 480
+    },
+    "capabilities": [],
+    "correlationId": "repro-report-preview-malformed"
+  }
+}

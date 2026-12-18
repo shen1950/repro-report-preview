@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.artifacts/
+.widget-build-receipt.json
+*.zip
+output/
+_scratch/
+.wsbaseline.json
+.wsproject
+AGENTS.md

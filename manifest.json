@@ -1,0 +1,52 @@
+{
+  "$schema": "@dp-bohrium/widget-sdk/schemas/widget-plugin-manifest.schema.json",
+  "name": "repro-report-preview",
+  "version": "0.1.0",
+  "displayName": "复现审查报告预览",
+  "description": "预览 experiment-repro-audit 技能产出的泄漏扫描报告 JSON（leakage_scan.json）：按严重度分组展示中文问题清单、文件:行、规则说明、修改建议、解析错误与扫描范围，并醒目标注“启发式初检，需人工确认”。",
+  "entry": "src/widget.ts",
+  "activationEvents": [
+    "workspace-file-opened"
+  ],
+  "capabilities": {
+    "files": {
+      "metadata": true,
+      "read": true
+    }
+  },
+  "contributes": {
+    "widget": {
+      "type": "file-preview",
+      "extensions": [
+        "json"
+      ]
+    }
+  },
+  "samples": [
+    {
+      "id": "default",
+      "title": "泄漏问题报告样例",
+      "request": "samples/default.json"
+    },
+    {
+      "id": "empty",
+      "title": "零问题报告样例",
+      "request": "samples/empty.json"
+    },
+    {
+      "id": "legacy",
+      "title": "旧版/缺字段报告样例",
+      "request": "samples/legacy.json"
+    },
+    {
+      "id": "malformed",
+      "title": "畸形 JSON 降级样例",
+      "request": "samples/malformed.json"
+    },
+    {
+      "id": "other-json",
+      "title": "非审查报告 JSON 样例",
+      "request": "samples/other-json.json"
+    }
+  ]
+}
